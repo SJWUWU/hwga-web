@@ -43,7 +43,7 @@ nav a.cta{background:var(--teal);color:#fff}
 <header><div class="bar">
   <a class="brand" href="#top"><img src="img/logo.jpg" alt="HWGA 標誌"><span>華江溼地守護聯盟<small>Huachiang Wetland Guardian Alliance</small></span></a>
   <nav aria-label="主選單">
-    <a href="#about">關於聯盟</a><a href="#wetland">華江溼地</a><a href="#work">生態監測成果</a><a href="#forum">華江濕地論壇</a><a href="#news">最新消息</a><a href="#join">一起參與</a><a class="cta" href="#contact">聯絡我們</a>
+    <a href="about.html">關於聯盟</a><a href="#wetland">華江溼地</a><a href="monitoring.html">生態監測成果</a><a href="forum.html">華江濕地論壇</a><a href="#news">最新消息</a><a href="#join">一起參與</a><a class="cta" href="#contact">聯絡我們</a>
   </nav>
 </div></header>
 
@@ -63,69 +63,23 @@ nav a.cta{background:var(--teal);color:#fff}
   </div>
   <figure class="photo"><img src="img/hero.jpg" alt="華江溼地空拍：蘆葦、灌叢與蜿蜒水道，遠方是臺北市區" width="1600" height="900"><figcaption>照片提供：吳思儒</figcaption></figure>
 </div></section>
-
 <style>
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);margin-top:24px}
-.facts{list-style:none;padding:0;margin:0;border-top:1px solid var(--line)}
-.facts li{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
-.facts b{font-family:"Noto Serif TC",serif;color:var(--teal);font-size:18px}
-.sub{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
-.sub span{background:var(--sand);border:1px solid var(--line);border-radius:8px;padding:6px 12px;font-size:14px}
-.org{margin-top:28px;display:grid;gap:14px;justify-items:center;padding:24px 12px;border:1px solid var(--line);border-radius:14px;background:var(--sand)}
-.org .lv{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;position:relative}
-.org .lv+.lv::before{content:"";position:absolute;top:-14px;left:50%;height:14px;border-left:1.5px solid var(--line)}
-.nd{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px 16px;font-weight:500;text-align:center}
-.nd small{display:block;font-size:13px;color:var(--mute);font-weight:400}
-.nd.key{border:2px solid var(--teal);color:var(--deep);font-weight:700}
-.grps .nd{border-top:3px solid var(--teal);font-size:15px}.grps .nd.edu{border-top-color:var(--mud)}
-@media(max-width:760px){.two{grid-template-columns:1fr}}
+.month{border-bottom:1px solid var(--line)}
+.mgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin-top:22px}
+.mc{border-radius:12px;padding:18px 20px;background:var(--sand)}
+.mc b{display:block;font:700 19px/1.3 "Noto Serif TC",serif;color:var(--deep);margin-bottom:6px}
+.mc p{margin:0;font-size:15px}
+.mtip{margin-top:18px;font-size:15px;color:var(--mute)}
 </style>
-<section class="band" id="about"><div class="wrap">
-  <h2>關於聯盟<span class="tag now">已確認</span></h2>
-  <div class="two">
-    <div>
-      <p>臺北市華江溼地守護聯盟是依人民團體法設立的非營利教育公益團體，整合關心華江溼地的社區居民、學者、專家與熱心人士，研究溼地生態，執行保育、復育與教育工作，以保護華江溼地環境為宗旨。</p><p style="font-size:14px;color:var(--mute)">（摘自聯盟組織章程第二條）</p>
-      <p class="todo">簡介 150–300 字（成立緣起、宗旨）待聯盟提供；理監事與會員單位經同意後具名</p>
-    </div>
-    <ul class="facts">
-      <li><b>2007</b><span>聯盟成立，開始生態監測</span></li>
-      <li><b>2014</b><span>正式立案成立「社團法人臺北市華江溼地守護聯盟」</span></li>
-      <li><b>2015</b><span>舉辦華江雁鴨季樂活溼地研討會；協辦臺北市教師淡水河系探究教學研習</span></li>
-      <li><b>2017</b><span>主辦華江雁鴨自然公園溼地導覽 12 場；與動保處合辦「濕坔雁行」雁鴨季</span></li>
-      <li><b>2018</b><span>合辦民間版溼地日系列講座與工作坊，促成「淡水河流域復育聯盟」</span></li>
-      <li><b>2020</b><span>舉辦華江雁鴨季「敬濕地法自然：後疫情時代的濕地樂活」交流會</span></li>
-      <li><b>2025</b><span>主辦華江濕地論壇</span></li>
-      <li><b>2026</b><span>續辦華江濕地論壇，景澤創意、台北記憶倉庫協辦</span></li>
-    </ul>
+<section class="band month" id="month"><div class="wrap">
+  <h2>十二月來華江看什麼<span class="tag now">本月看點</span></h2>
+  <div class="mgrid">
+    <div class="mc"><b>小水鴨回來了</b><p>華江最具代表性的冬候鳥，10 月底起陸續抵達，12 月數量逐漸增加，到隔年 1、2 月最多（114 年各約百隻）。</p></div>
+    <div class="mc"><b>冬候鳥陸續報到</b><p>花嘴鴨、磯鷸等冬候鳥在秋冬出現；113 年冬季還記錄到田鷸與白琵鷺。</p></div>
+    <div class="mc"><b>一年中鳥種最多的時候</b><p>114 年 11 月記錄到 42 種鳥，是全年最多的月份，冬季的灘地最熱鬧。</p></div>
+    <div class="mc"><b>水邊的冬季植物</b><p>植物組 12 月記錄到野菰；月池周邊植物從秋季低點回升到 40 種。</p></div>
   </div>
-  <div class="org" aria-label="組織架構">
-    <div class="lv"><span class="nd">會員大會</span></div>
-    <div class="lv"><span class="nd">理事會</span><span class="nd">監事會</span></div>
-    <div class="lv"><span class="nd key">秘書處<small>秘書長</small></span></div>
-    <div class="lv grps"><span class="nd">鳥相組</span><span class="nd">底棲組</span><span class="nd">植物組</span><span class="nd">蝶相組</span><span class="nd">兩棲組</span><span class="nd">月池組</span><span class="nd edu">環境教育組</span></div>
-  </div>
-  <p class="todo">秘書處編制待會員大會或理事會通過；各組組長之後公布</p>
-  <div class="sub" aria-label="第二層頁面"><span>緣起與宗旨</span><span>大事記</span><span>組織與分組</span><span>會員單位與夥伴</span><span>章程</span></div>
-</div></section>
-
-<style>
-.wet{background:var(--sand)}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin-top:24px}
-.stat{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:18px}
-.stat strong{display:block;font-family:"Noto Serif TC",serif;font-size:clamp(24px,3vw,30px);color:var(--deep)}
-.stat span{color:var(--mute);font-size:14px}
-</style>
-<section class="band wet" id="wetland"><div class="wrap">
-  <h2>華江溼地<span class="tag now">上線版</span></h2>
-  <p style="max-width:42em">位在臺北市萬華區華江橋下，新店溪與大漢溪在此匯流為淡水河。水流變緩、泥沙沉積，形成寬廣的沙洲與泥灘，是北臺灣雁鴨度冬的重要棲地。</p>
-  <div class="stats">
-    <div class="stat"><strong>1983</strong><span>臺北市公告候鳥生態保育區</span></div>
-    <div class="stat"><strong>1996</strong><span>設立華江雁鴨自然公園</span></div>
-    <div class="stat"><strong>1998</strong><span>國際鳥盟列為重要野鳥棲地（IBA）</span></div>
-    <div class="stat"><strong>9 月–3 月</strong><span>雁鴨度冬季，小水鴨最多</span></div>
-  </div>
-  <p class="todo">代表照片、場域地圖（雲端已有萬華行政對照圖與 1921 日治圖可改繪）、四季看點待補</p>
-  <div class="sub"><span>位置與範圍</span><span>生態與物種</span><span>四季看點</span><span>保護區沿革</span><span>交通與參訪</span></div>
+  <p class="mtip">小提醒：帶雙筒望遠鏡，在賞鳥平台安靜觀察，不靠近、不餵食鴨群。最新鳥況請看<a href="https://www.facebook.com/HWGATW" rel="noopener">聯盟 Facebook</a>。</p>
 </div></section>
 
 <style>
@@ -168,117 +122,116 @@ nav a.cta{background:var(--teal);color:#fff}
 .lit a{white-space:nowrap}
 .lit .k{display:inline-block;font-size:12px;border:1px solid var(--line);border-radius:99px;padding:0 8px;margin-right:6px;color:var(--mute)}
 </style>
+<style>
+.more{display:inline-flex;align-items:center;gap:6px;margin-top:auto;padding-top:6px;font-weight:500;text-decoration:none}
+.more:hover{text-decoration:underline}
+.wbtn{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border-radius:99px;border:1px solid var(--teal);color:var(--deep);text-decoration:none;font-weight:500}
+.btn.fill{background:var(--teal);color:#fff}
+.crumb{font-size:14px;color:var(--mute);margin-bottom:10px}.crumb a{color:var(--mute)}
+.jump{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.jump a{font-size:14px;padding:6px 14px;border-radius:99px;background:var(--sand);text-decoration:none;color:var(--ink)}
+.gd{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(20px,3vw,40px);padding:36px 0;border-top:1px solid var(--line);scroll-margin-top:80px}
+.gd .ph img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;display:block}
+.gd .bd{display:flex;flex-direction:column;gap:12px}
+.gd h3{font-size:28px;color:var(--deep);display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.gd h3 small{font:400 14px "Noto Sans TC",sans-serif;color:var(--mute)}
+.gd h4{font:600 15px "Noto Sans TC",sans-serif;margin:6px 0 0;color:var(--ink)}
+.gd p{margin:0;font-size:15.5px}.gd .warn{color:var(--mute);font-size:15px}
+.gd ul{margin:0;padding-left:1.2em;font-size:14.5px;display:grid;gap:4px}
+.gd .bars{height:96px}
+@media(max-width:820px){.gd{grid-template-columns:1fr}}
+</style>
 <section class="band" id="work"><div class="wrap">
   <h2>生態監測成果<span class="tag">第二批</span></h2>
   <p style="max-width:46em">聯盟依物種與棲地分組，每月或每季在華江溼地固定調查。114 年度六個監測組共出動 53 次、志工 181 人次，成果作為棲地經營管理與氣候變遷環境變動的依據；環境教育組把監測帶進學校與社區。</p>
-
   <div class="gcards">
-    <article class="gc" id="g-bird"><div class="ph"><span class="pyr">小水鴨（公、母）</span><img src="img/bird.jpg" alt="泥灘上覓食的一對小水鴨" loading="lazy"></div><div class="bd">
+    <article class="gc" id="hg-bird"><div class="ph"><span class="pyr">小水鴨（公、母）</span><img src="img/bird.jpg" alt="泥灘上覓食的一對小水鴨" loading="lazy"></div><div class="bd">
       <h3>鳥相組<small>每月一次・穿越線法</small></h3>
       <div class="nums"><div><b>71 種</b><span>28 科（114 年截至 11 月）</span></div><div><b>104 隻</b><span>小水鴨 1 月高峰</span></div><div><b>93 人次</b><span>年度志工投入</span></div></div>
       <figure class="mini" data-c='{"t": "114 年每月記錄鳥種數", "u": "種", "l": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11"], "v": [38, 36, 33, 33, 30, 22, 31, 35, 41, 38, 42]}'><figcaption>114 年每月記錄鳥種數</figcaption><div class="bars"></div></figure>
-      <p>小水鴨是華江最具代表性的冬候鳥，114 年 1、2 月各約百隻，3 月起北返、10 月底再回來。長期看，1–4 月同期紀錄從 2009–2011 年每年 6,000 隻以上降到 2016 年 781 隻。</p>
-      <p class="warn">近三年穩定出現的雁鴨科只剩小水鴨與花嘴鴨；夏季長草覆蓋灘地，建議增加賞鳥平台前除草。</p>
+      <a class="more" href="monitoring.html#g-bird">看鳥相組詳細介紹 →</a>
     </div></article>
-
-    <article class="gc" id="g-crab"><div class="ph"><span class="pyr">台灣泥蟹｜吳思儒 攝</span><img src="img/crab.jpg" alt="泥灘上舉螯的台灣泥蟹群" loading="lazy"></div><div class="bd">
+<article class="gc" id="hg-crab"><div class="ph"><span class="pyr">台灣泥蟹｜吳思儒 攝</span><img src="img/crab.jpg" alt="泥灘上舉螯的台灣泥蟹群" loading="lazy"></div><div class="bd">
       <h3>底棲組<small>春、夏、秋各一次</small></h3>
       <div class="nums"><div><b>147.6</b><span>4 月平均密度（隻/m²）</span></div><div><b>323.6</b><span>8 月全年高峰</span></div><div><b>40.9</b><span>11 月度冬下降</span></div></div>
       <figure class="mini" data-c='{"t": "114 年泥灘蟹類平均密度（隻/m²）", "u": "", "l": ["4 月", "8 月", "11 月"], "v": [147.6, 323.6, 40.9]}'><figcaption>114 年泥灘蟹類平均密度（隻/m²）</figcaption><div class="bars"></div></figure>
-      <p>8 月幼蟹密度約 50 隻/m²、平均背甲寬降到 4.31 mm，夏季是泥灘蟹類繁殖與幼體加入的關鍵期。</p>
-      <p class="warn">建議 8 月嚴格限制泥灘地的踩踏與工程擾動。</p>
+      <a class="more" href="monitoring.html#g-crab">看底棲組詳細介紹 →</a>
     </div></article>
-
-    <article class="gc" id="g-plant"><div class="ph"><span class="pyr">2025</span><img src="img/plant.jpg" alt="114 年植物調查記錄的開花植物" loading="lazy"></div><div class="bd">
+<article class="gc" id="hg-plant"><div class="ph"><span class="pyr">2025</span><img src="img/plant.jpg" alt="114 年植物調查記錄的開花植物" loading="lazy"></div><div class="bd">
       <h3>植物組<small>每月一次・分區與穿越線</small></h3>
       <div class="nums"><div><b>71 種</b><span>4 月全年高峰</span></div><div><b>52 種</b><span>5 月南區人工草地</span></div><div><b>39 人次</b><span>年度志工投入</span></div></div>
       <figure class="mini" data-c='{"t": "114 年雙月穿越線記錄植物種數", "u": "種", "l": ["2 月", "4 月", "6 月", "8 月", "10 月", "12 月"], "v": [60, 71, 38, 42, 42, 43]}'><figcaption>114 年雙月穿越線記錄植物種數</figcaption><div class="bars"></div></figure>
-      <p>菊科在各樣區都是優勢科，其次為禾本科、豆科、莎草科。定期割草的人工草地物種最多，長草區多被蘆葦、小花蔓澤蘭佔據。</p>
-      <p class="warn">外來入侵種小花蔓澤蘭正在結果飄散；12 月記錄到野菰。</p>
+      <a class="more" href="monitoring.html#g-plant">看植物組詳細介紹 →</a>
     </div></article>
-
-    <article class="gc" id="g-butterfly"><div class="ph"><span class="pyr">孔雀蛺蝶｜范義彬 攝</span><img src="img/butterfly.jpg" alt="停在大花咸豐草上展翅的孔雀蛺蝶" loading="lazy"></div><div class="bd">
+<article class="gc" id="hg-butterfly"><div class="ph"><span class="pyr">孔雀蛺蝶｜范義彬 攝</span><img src="img/butterfly.jpg" alt="停在大花咸豐草上展翅的孔雀蛺蝶" loading="lazy"></div><div class="bd">
       <h3>蝶相組<small>每月一次・穿越線法</small></h3>
       <div class="nums"><div><b>44 種</b><span>5 科（2023–2025）</span></div><div><b>1,537</b><span>累計隻次</span></div><div><b>20 種</b><span>蜜源植物</span></div></div>
       <figure class="mini" data-c='{"t": "114 年每月蝶類隻次（1–10 月）", "u": "", "l": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10"], "v": [147, 140, 610, 772, 174, 147, 93, 176, 109, 109]}'><figcaption>114 年每月蝶類隻次（1–10 月）</figcaption><div class="bars"></div></figure>
-      <p>沖繩小灰蝶、小小灰蝶合計 552 隻次最多；大花咸豐草吸引 21 種蝶類訪花。缺少代表森林的蛇目蝶類，華江屬典型的草原型蝶相。</p>
-      <p class="warn">建議 4 月至 5 月中旬避免大規模除草。</p>
+      <a class="more" href="monitoring.html#g-butterfly">看蝶相組詳細介紹 →</a>
     </div></article>
-
-    <article class="gc" id="g-frog"><div class="ph"><span class="pyr">黑眶蟾蜍｜吳思儒 攝</span><img src="img/frog.jpg" alt="夜間燈光下水泥牆邊的黑眶蟾蜍" loading="lazy"></div><div class="bd">
+<article class="gc" id="hg-frog"><div class="ph"><span class="pyr">黑眶蟾蜍｜吳思儒 攝</span><img src="img/frog.jpg" alt="夜間燈光下水泥牆邊的黑眶蟾蜍" loading="lazy"></div><div class="bd">
       <h3>兩棲組<small>每季一次夜調・7 條樣線</small></h3>
       <div class="nums"><div><b>4 種</b><span>4 科蛙類</span></div><div><b>898</b><span>年度隻次</span></div><div><b>483</b><span>小雨蛙，佔 53.8%</span></div></div>
       <figure class="mini" data-c='{"t": "114 年各蛙種隻次（四季合計）", "u": "", "l": ["小雨蛙", "澤蛙", "黑眶蟾蜍", "斑腿樹蛙"], "v": [483, 350, 58, 7]}'><figcaption>114 年各蛙種隻次（四季合計）</figcaption><div class="bars"></div></figure>
-      <p>華江橋下水池（樣線 5）蛙種與數量最多。黑眶蟾蜍 58 隻次，為近五年新高。</p>
-      <p class="warn">外來入侵種斑腿樹蛙自 2021 年發現後持續出現，菜園擴大與儲水容器可能助長擴散。</p>
+      <a class="more" href="monitoring.html#g-frog">看兩棲組詳細介紹 →</a>
     </div></article>
-
-    <article class="gc" id="g-moon"><div class="ph"><span class="pyr">月池｜衛星影像：Google</span><img src="img/moon.jpg" alt="月池衛星影像：新月形水池、生態島與橫越的木棧道" loading="lazy"></div><div class="bd">
+<article class="gc" id="hg-moon"><div class="ph"><span class="pyr">月池｜衛星影像：Google</span><img src="img/moon.jpg" alt="月池衛星影像：新月形水池、生態島與橫越的木棧道" loading="lazy"></div><div class="bd">
       <h3>月池組<small>每月一次・物候監測</small></h3>
       <div class="nums"><div><b>66 種</b><span>1 月月池周邊（22 科）</span></div><div><b>12 次</b><span>年度調查</span></div><div><b>4 處</b><span>紅火蟻巢（已通報）</span></div></div>
       <figure class="mini" data-c='{"t": "114 年每月月池周邊植物種數", "u": "種", "l": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12"], "v": [66, 69, 59, 61, 48, 55, 40, 23, 21, 25, 23, 40]}'><figcaption>114 年每月月池周邊植物種數</figcaption><div class="bars"></div></figure>
-      <p>月池西側靠自行車道的區塊物種最豐富。銅錢草自 4 月起在東岸爆發，至 7 月成為絕對優勢種，綬草、線柱蘭幾乎消失。</p>
-      <p class="warn">布袋蓮隨潮汐入侵、9–10 月水體混濁有油汙、生態島土堤崩塌，需優先處理。</p>
+      <a class="more" href="monitoring.html#g-moon">看月池組詳細介紹 →</a>
     </div></article>
-
-    <article class="gc edu" id="g-edu"><div class="ph"><span class="pyr">草地掃網觀察昆蟲</span><img src="img/edu.jpg" alt="在華江雁鴨自然公園草地上用捕蟲網掃網觀察昆蟲，背景為斜張橋" loading="lazy"></div><div class="bd">
+<article class="gc edu" id="hg-edu"><div class="ph"><span class="pyr">草地掃網觀察昆蟲</span><img src="img/edu.jpg" alt="在華江雁鴨自然公園草地上用捕蟲網掃網觀察昆蟲，背景為斜張橋" loading="lazy"></div><div class="bd">
       <h3>環境教育組<small>論壇・培訓・營隊</small></h3>
       <div class="nums"><div><b>8 場</b><span>114 年度活動</span></div><div><b>約 254</b><span>參與人次</span></div><div><b>2 梯</b><span>夏令營（40、36 人）</span></div></div>
       <figure class="mini" data-c='{"t": "114 年各活動參與人數", "u": "", "l": ["論壇", "移訓", "讀書", "讀書", "工坊", "工坊", "營隊", "營隊", "發表"], "v": [54, 27, 12, 10, 21, 22, 40, 36, 22]}'><figcaption>114 年各活動參與人數</figcaption><div class="bars"></div></figure>
-      <p>辦理華江濕地論壇、志工移地訓練、讀書會、夏令營培力工作坊與年度成果發表會，把監測數據轉成學童看得懂的濕地課程。</p>
+      <a class="more" href="monitoring.html#g-edu">看環境教育組詳細介紹 →</a>
     </div></article>
   </div>
-  <p class="src">資料來源：臺北市華江溼地守護聯盟，114 年度國家重要濕地生態環境調查及復育計畫期末報告（2025-12）；各組圖表為 114 年（2025）數據：鳥相取自華江鳥類資料統計 2025、蝶相取自蝶調統計表、其餘取自期末報告；斑腿樹蛙隻次由總數推算。照片：聯盟物種照片庫、監測紀錄與 114 年度期末報告，左下標物種、攝影者與拍攝年份。</p>
-  <p class="todo">物種照拍攝地點待確認是否在華江</p>
+  <div class="wbtn"><a class="btn fill" href="monitoring.html">看各組完整監測成果</a><a class="btn" href="monitoring.html#literature">研究與文獻</a></div>
+</div></section>
 
-  <div class="lit" id="literature">
-    <h3>監測報告與相關文獻</h3>
-    <p style="margin:0;color:var(--mute);font-size:15px">以華江溼地為研究地點的學術論文與報告，依類別、年份新到舊排列。</p>
-    <h4 class="lh">期刊論文</h4>
-    <ol>
-      <li>Lin, H.-J., Huang, C.-H., Hwang, G.-W., Hsu, C.-B., Chen, C.-P., &amp; Hsieh, H.-L. (2016). Hydrology drives vegetation succession in a tidal freshwater wetland of subtropical Taiwan. <i>Wetlands</i>, 36(6), 1109–1117. <a href="https://link.springer.com/article/10.1007/s13157-016-0828-6">DOI</a></li>
-      <li>施上粟、黃國文、俞維昇、陳有祺、方偉達（2015）。華江溼地小水鴨棲地復育方案選擇評估。《農業工程學報》，61(1)，65–80。<a href="https://doi.org/10.29974/JTAE.201503_61(1).0005">DOI</a></li>
-      <li>An ecosystem-service approach to evaluate the role of non-native species in urbanized wetlands (2015). <i>International Journal of Environmental Research and Public Health</i>, 12(4)（華江溼地為研究樣區之一）。<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4410225/">全文</a></li>
-      <li>Hsu, C.-B., Hwang, G.-W., Lu, J.-F., Chen, C.-P., Tao, H.-H., &amp; Hsieh, H.-L. (2014). Habitat characteristics of the wintering common teal in the Huajiang wetland, Taiwan. <i>Wetlands</i>, 34(6), 1207–1218. <a href="https://link.springer.com/article/10.1007/s13157-014-0581-7">DOI</a></li>
-      <li>方偉達、薛怡珍、何一先（2008）。河川匯流處低水護岸之生態影響現象—以華江雁鴨自然公園為例。《環境與生態學報》，1(2)。</li>
-    </ol>
-    <h4 class="lh">學位論文</h4>
-    <ol>
-      <li>曾威捷（2015）。以小水鴨（<i>Anas crecca</i>）分布探討華江濕地棲地改善工程的影響（碩士論文）。國立臺灣大學生態學與演化生物學研究所。<a href="https://tdr.lib.ntu.edu.tw/handle/123456789/52428">臺大典藏</a></li>
-      <li>黃國文（2012）。華江濕地小水鴨度冬棲地之適應性管理（博士論文）。國立臺灣大學土木工程學系。<a href="https://scholars.lib.ntu.edu.tw/handle/123456789/172271">臺大學術庫</a></li>
-      <li>吳台琪（2011）。社區參與華江雁鴨自然公園長期生態監測之研究（碩士論文）。國立臺灣大學農業經濟學研究所。<a href="http://ntur.lib.ntu.edu.tw/handle/246246/253014">臺大典藏</a></li>
-      <li>吳思儒（2008）。濕地的社區參與式管理—以臺北市華江雁鴨自然公園為例（碩士論文）。國立臺北大學自然資源與環境管理研究所。<a href="https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclcdr&amp;s=id%3D%22095NTPU0399004%22.&amp;searchmode=basic">博碩士論文系統</a></li>
-      <li>陳玟瑾（2000）。臺北市華江雁鴨自然公園使用者態度之研究（碩士論文）。國立臺灣大學森林學研究所。</li>
-    </ol>
-    <h4 class="lh">研討會論文</h4>
-    <ol>
-      <li>范義彬（2025）。依據生態監測為基礎的除草管理—以華江雁鴨自然公園為例。第十六屆台灣濕地生態系研討會。</li>
-      <li>吳思儒、陳建志、林柏安、阮韞澈、郭子嘉（2024）。臺北市華江濕地地形變化對於底棲生物之影響。第十五屆台灣濕地生態系研討會，國立臺灣師範大學。</li>
-      <li>Liao, C.-Y., Hsu, A.-T., Wang, J.-F., et al. (2019). Linkage of habitat conditions and declination of green-winged teal (<i>Anas crecca</i>) population in the Huajiang wetland of Taiwan. EGU General Assembly 2019. <a href="https://ui.adsabs.harvard.edu/abs/2019EGUGA..21.6303L/abstract">摘要</a></li>
-      <li>徐崇斌、陶曉航、黃國文、陳章波、謝蕙蓮（2012）。華江溼地小水鴨越冬棲地之特徵。第四屆海峽兩岸人工濕地暨第三屆台灣濕地生態系聯合研討會。<a href="https://ir.sinica.edu.tw/handle/201000000A/10254">中研院典藏</a></li>
-      <li>范義彬、黃馨葱、吳思儒、謝蕙蓮、陳章波（2012）。溼地探索教育之實施—以華江雁鴨自然公園為例。第四屆海峽兩岸人工濕地暨第三屆台灣濕地生態系聯合研討會。<a href="https://ir.sinica.edu.tw/handle/201000000A/10253">中研院典藏</a></li>
-      <li>范義彬、黃馨葱、吳思儒、謝蕙蓮、陳章波（2011）。華江雁鴨自然公園社區營造暨濕地教育。第二屆台灣濕地生態系研討會。<a href="https://ir.sinica.edu.tw/handle/201000000A/10117">中研院典藏</a></li>
-      <li>黃國文、范嵐楓、謝蕙蓮、陳章波、施上粟、李聖文、李鴻源（2011）。華江濕地環境因子與小水鴨數量變化之研究。第二屆台灣濕地生態系研討會。<a href="https://ir.sinica.edu.tw/handle/201000000A/10124">中研院典藏</a></li>
-      <li>黃國文、黃守忠、謝蕙蓮、陳章波、楊勝崎、陳曉怡、李鴻源（2011）。雁鴨度冬期華江濕地風速空間分布特性之研究。第二屆台灣濕地生態系研討會。<a href="https://ir.sinica.edu.tw/handle/201000000A/10123">中研院典藏</a></li>
-      <li>黃俊翰、徐崇斌、陳章波、謝蕙蓮（2011）。華江濕地植被分佈成因之探討。第二屆台灣濕地生態系研討會。<a href="https://ir.sinica.edu.tw/handle/201000000A/10122">中研院典藏</a></li>
-      <li>黃守忠、陳岳輝、黃國文、盧堅富、謝蕙蓮（2011）。小水鴨在華江濕地度冬期間的時間與空間分佈變化。第二屆台灣濕地生態系研討會。<a href="https://ir.sinica.edu.tw/handle/201000000A/10234">中研院典藏</a></li>
-      <li>吳思儒、范義彬、陳章波、黃馨葱、謝蕙蓮（2010）。社區推廣濕地環境教育—以臺北市華江雁鴨季嘉年華為例。2010 環境教育學術暨實務交流研討會。<a href="https://ir.sinica.edu.tw/handle/201000000A/10112">中研院典藏</a></li>
-      <li>吳思儒、范義彬、陳章波、謝蕙蓮、黃馨葱（2010）。學校本位的濕地教育營造—以臺北市立大理高中為例。2010 環境教育學術暨實務交流研討會。<a href="https://ir.sinica.edu.tw/handle/201000000A/10113">中研院典藏</a></li>
-      <li>吳思儒、范義彬、陳章波、謝蕙蓮、黃馨葱（2010）。社區推廣濕地保育—以臺北市華江雁鴨季嘉年華為例。第一屆台灣溼地生態系研討會。<a href="https://ir.sinica.edu.tw/handle/201000000A/10100">中研院典藏</a></li>
-      <li>朱蕙芳、范義彬、黃馨葱、謝蕙蓮、陳章波（2010）。溼地教育之實施—以華江雁鴨自然公園為例。第一屆台灣溼地生態系研討會。<a href="https://ir.sinica.edu.tw/handle/201000000A/10109">中研院典藏</a></li>
-      <li>王芳琳、黃守忠、廖思涵、李雅雯、謝蕙蓮、陳章波（2010）。華江濕地小水鴨攝食地食物質量之初探。第一屆台灣溼地生態系研討會。<a href="https://ir.sinica.edu.tw/handle/201000000A/10101">中研院典藏</a></li>
-      <li>方偉達、何一先、方偉宏（2007）。華江橋雁鴨保護區棲地變遷研究。2007 溼地環境與生態旅遊研討會，臺南。</li>
-    </ol>
-    <h4 class="lh">監測與計畫報告</h4>
-    <ol>
-      <li>臺北市華江溼地守護聯盟（2025）。《114 年度國家重要濕地生態環境調查及復育計畫：華江雁鴨自然公園溼地保育經營管理計畫 期末報告》。農業部林業及自然保育署補助、臺北市政府動物保護處主辦。</li>
-      <li>大浪據文化有限公司（2024）。《113 年臺北市華江濕地清淤工程生態監測結案報告書》（計畫主持人：吳思儒）。臺北市政府動物保護處委託；臺北市華江溼地守護聯盟協力。</li>
-      <li>吳思儒（2023）。《110 至 111 年度淡水河流域重要濕地（含保育利用計畫範圍）委託管理成果報告》（含大漢新店重要濕地）。內政部營建署城鄉發展分署；景澤創意有限公司。</li>
-      <li>臺北市政府（2017）。《臺北市野雁保護區保育計畫》（106 年 2 月修，農委會核定版）。<a href="https://biodiv.gov.taipei/upload/down/report107%E5%B9%B4%E5%BA%A6%E8%87%BA%E5%8C%97%E5%B8%82%E8%87%AA%E7%84%B6%E4%BF%9D%E8%AD%B7%E5%8D%80%E5%9F%9F%E5%8F%8A%E5%85%B6%E5%91%A8%E9%82%8A%E7%92%B0%E5%A2%83%E7%9B%A3%E6%B8%AC%E8%A8%88%E7%95%AB107022715_2.pdf">PDF</a></li>
-      <li>臺北市政府（2010）。《99 年度國家重要溼地生態環境調查及復育計畫：華江雁鴨自然公園溼地保育經營管理計畫》（含子計畫二：社區長期生態監測）。<a href="https://wetland-tw.nps.gov.tw/upload/file/20190611150855583.pdf">PDF</a></li>
-    </ol>
-    <p class="todo">歷年聯盟期末報告（98–113 年度）可再補；論壇簡報待補</p>
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);margin-top:24px}
+.facts{list-style:none;padding:0;margin:0;border-top:1px solid var(--line)}
+.facts li{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.facts b{font-family:"Noto Serif TC",serif;color:var(--teal);font-size:18px}
+.sub{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.sub span{background:var(--sand);border:1px solid var(--line);border-radius:8px;padding:6px 12px;font-size:14px}
+.org{margin-top:28px;display:grid;gap:14px;justify-items:center;padding:24px 12px;border:1px solid var(--line);border-radius:14px;background:var(--sand)}
+.org .lv{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;position:relative}
+.org .lv+.lv::before{content:"";position:absolute;top:-14px;left:50%;height:14px;border-left:1.5px solid var(--line)}
+.nd{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px 16px;font-weight:500;text-align:center}
+.nd small{display:block;font-size:13px;color:var(--mute);font-weight:400}
+.nd.key{border:2px solid var(--teal);color:var(--deep);font-weight:700}
+.grps .nd{border-top:3px solid var(--teal);font-size:15px}.grps .nd.edu{border-top-color:var(--mud)}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+</style>
+<section class="band" id="about"><div class="wrap">
+  <h2>關於聯盟<span class="tag now">已確認</span></h2>
+  <p style="max-width:46em;margin-top:18px">臺北市華江溼地守護聯盟是依人民團體法設立的非營利教育公益團體，整合關心華江溼地的社區居民、學者、專家與熱心人士，研究溼地生態，執行保育、復育與教育工作。2007 年成立並開始生態監測，2014 年正式立案。</p>
+  <div class="wbtn"><a class="btn" href="about.html">大事記與組織架構 →</a></div>
+</div></section>
+
+<style>
+.wet{background:var(--sand)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin-top:24px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:18px}
+.stat strong{display:block;font-family:"Noto Serif TC",serif;font-size:clamp(24px,3vw,30px);color:var(--deep)}
+.stat span{color:var(--mute);font-size:14px}
+</style>
+<section class="band wet" id="wetland"><div class="wrap">
+  <h2>華江溼地<span class="tag now">上線版</span></h2>
+  <p style="max-width:42em">位在臺北市萬華區華江橋下，新店溪與大漢溪在此匯流為淡水河。水流變緩、泥沙沉積，形成寬廣的沙洲與泥灘，是北臺灣雁鴨度冬的重要棲地。</p>
+  <div class="stats">
+    <div class="stat"><strong>1983</strong><span>臺北市公告候鳥生態保育區</span></div>
+    <div class="stat"><strong>1996</strong><span>設立華江雁鴨自然公園</span></div>
+    <div class="stat"><strong>1998</strong><span>國際鳥盟列為重要野鳥棲地（IBA）</span></div>
+    <div class="stat"><strong>9 月–3 月</strong><span>雁鴨度冬季，小水鴨最多</span></div>
   </div>
+  <p class="todo">代表照片、場域地圖（雲端已有萬華行政對照圖與 1921 日治圖可改繪）、四季看點待補</p>
+  <div class="sub"><span>位置與範圍</span><span>生態與物種</span><span>四季看點</span><span>保護區沿革</span><span>交通與參訪</span></div>
 </div></section>
 
 
@@ -305,37 +258,10 @@ nav a.cta{background:var(--teal);color:#fff}
   <h2>華江濕地論壇<span class="tag now">上線版</span></h2>
   <div class="yrs">
     <div class="yr"><b>2026</b>主辦：臺北市華江溼地守護聯盟<br>協辦：景澤創意、台北記憶倉庫<p class="todo">日期、地點、主題、議程待依計畫書 V10 定稿填入</p></div>
-    <div class="yr"><b>2025</b>主辦：臺北市華江溼地守護聯盟<br>3 月 15 日（六）上午・臺北記憶倉庫<p><a href="#forum2025">看議程 ↓</a></p></div>
+    <div class="yr"><b>2025</b>主辦：臺北市華江溼地守護聯盟<br>3 月 15 日（六）上午・臺北記憶倉庫<p><a href="forum.html#forum2025">看議程 ↓</a></p></div>
     <div class="yr"><b>2027</b>是否續辦與預定時間待聯盟決定</div>
   </div>
-  <div class="fd" id="forum2025">
-    <div>
-      <h3>2025 華江濕地論壇</h3>
-      <p>臺北市野雁保護區緊鄰都市中心，是水鳥棲息的家園。聯盟自 2007 年起以生態監測、探索教育、入校推廣與雁鴨季守護濕地，但濕地受河川營力影響逐漸陸化，水鳥棲地持續被壓縮；即使修訂《臺北市野雁保護區保育計畫》並持續投入清淤，整體品質提升仍有限。論壇以在地長期觀察資料為基礎，邀請產、官、學、民、研共同尋求華江濕地永續的未來。</p>
-      <h4>論壇目的</h4>
-      <ol>
-        <li>提升社區居民對野雁保護區與華江雁鴨自然公園的認識</li>
-        <li>集中討論經營管理面臨的問題及改善方案</li>
-        <li>加強推動生態教育與保育計畫</li>
-      </ol>
-      <h4>時間與地點</h4>
-      <p>2025 年 3 月 15 日（六）09:00–12:30<br>臺北記憶倉庫（臺北市忠孝西路一段 265 號）</p>
-      <h4>參加對象</h4>
-      <p>政府機關、專家學者、民意代表、周邊居民與關心生態的民眾</p>
-    </div>
-    <div>
-      <h4 style="margin-top:0">議程</h4>
-      <table class="ag">
-        <tr><td>09:15–09:45<br><small>主題講座</small></td><td>台灣濕地保護及復育<br><small>方偉達｜臺灣師範大學理學院副院長</small></td></tr>
-        <tr><td>09:45–11:30<br><small>專題講座</small></td><td>臺北市野雁保護區核心區生態調查成果<br><small>吳思儒｜聯盟常務理事</small></td></tr>
-        <tr><td></td><td>臺北市華江雁鴨自然公園的生態調查成果<br><small>范義彬｜聯盟理事長</small></td></tr>
-        <tr><td></td><td>臺北市華江濕地環境教育推廣成果<br><small>楊玉葉｜聯盟常務理事</small></td></tr>
-        <tr><td></td><td>臺北市華江濕地經營管理課題<br><small>吳思儒｜聯盟常務理事</small></td></tr>
-        <tr><td>11:30–12:30<br><small>綜合論壇</small></td><td>陳章波（中央研究院生物多樣性研究中心退休研究員）、方偉達、范義彬，以及相關政府機關與企業 ESG 代表</td></tr>
-      </table>
-      <p class="todo">綜合論壇實際出席的機關與企業待確認；活動照片與會議紀錄待補</p>
-    </div>
-  </div>
+  <div class="wbtn"><a class="btn" style="color:#fff;border-color:#fff" href="forum.html">歷屆論壇與議程 →</a></div>
 </div></section>
 
 <section class="band" id="news"><div class="wrap">
@@ -366,7 +292,7 @@ footer a{color:#fff}
 .credit{margin-top:24px!important;padding-top:16px;border-top:1px solid #ffffff26;font-size:13px;color:#a9cfc6;display:block!important}
 </style>
 <footer id="contact"><div class="wrap">
-  <div style="display:flex;gap:16px;align-items:center"><img src="img/logo.jpg" alt=""><div><strong style="color:#fff">臺北市華江溼地守護聯盟</strong><br><span style="font-size:14px">信箱：待提供　｜　社群連結：待提供</span></div></div>
+  <div style="display:flex;gap:16px;align-items:center"><img src="img/logo.jpg" alt=""><div><strong style="color:#fff">臺北市華江溼地守護聯盟</strong><br><span style="font-size:14px">信箱：待提供　｜　<a href="https://www.facebook.com/HWGATW" rel="noopener">Facebook 粉絲專頁</a></span></div></div>
 </div>
   <div class="wrap credit">© 臺北市華江溼地守護聯盟　｜　網站維護：大浪據文化有限公司</div>
 </footer>

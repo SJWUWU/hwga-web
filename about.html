@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>關於聯盟｜華江溼地守護聯盟</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 安靜、在地、長期守護的公民團體
+   IDEA: 一張溼地導覽解說牌——潮線、沙洲、雁鴨
+   PICTURE: 封面為華江溼地空拍照（吳思儒提供）
+   COLOUR and TYPE: 標誌青綠 #0C9480 主色、沙洲米 #f3efe4、泥灘褐點綴；Noto Serif TC 標題
+   LAYOUT: 單頁捲動，六段對應六個主選單，每段標示上線批次 */
+:root{color-scheme:light dark;--teal:#0C9480;--deep:light-dark(#08584d,#7fd4c4);--bg:light-dark(#fbfaf6,#0c1a18);--sand:light-dark(#f3efe4,#14262a);--ink:light-dark(#14211f,#e6efec);--mute:light-dark(#55635f,#9fb3ae);--line:light-dark(#d9d3c3,#24403b);--mud:#9a6b3f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.7 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Noto Serif TC",serif;line-height:1.15;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,4vw,40px);color:var(--deep)}
+a{color:var(--deep)}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}.wrap{max-width:1180px;margin:0 auto}
+.tag{display:inline-block;font-size:13px;padding:2px 10px;border-radius:99px;border:1px solid var(--line);color:var(--mute);margin-left:10px;vertical-align:middle;font-family:"Noto Sans TC",sans-serif}
+.tag.now{background:var(--teal);color:#fff;border-color:var(--teal)}
+.todo{color:var(--mute);font-size:14px;border-left:3px solid var(--line);padding-left:12px;margin-top:14px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{max-width:1180px;margin:0 auto;display:flex;align-items:center;gap:16px;padding:10px max(5vw,16px);flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:700}
+.brand img{width:40px;height:40px;border-radius:4px}
+.brand small{display:block;font-weight:400;font-size:12px;color:var(--mute);line-height:1.2}
+nav{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
+nav a{text-decoration:none;color:var(--ink);padding:10px 12px;border-radius:8px;font-size:15px;min-height:44px;display:flex;align-items:center}
+nav a:hover,nav a:focus-visible{background:var(--sand)}
+nav a.cta{background:var(--teal);color:#fff}
+@media(max-width:900px){nav{width:100%;margin:0;overflow-x:auto;flex-wrap:nowrap}nav a{flex:none}}
+</style>
+<header><div class="bar">
+  <a class="brand" href="index.html#top"><img src="img/logo.jpg" alt="HWGA 標誌"><span>華江溼地守護聯盟<small>Huachiang Wetland Guardian Alliance</small></span></a>
+  <nav aria-label="主選單">
+    <a href="about.html">關於聯盟</a><a href="index.html#wetland">華江溼地</a><a href="monitoring.html">生態監測成果</a><a href="forum.html">華江濕地論壇</a><a href="index.html#news">最新消息</a><a href="index.html#join">一起參與</a><a class="cta" href="#contact">聯絡我們</a>
+  </nav>
+</div></header>
+<style>.crumb{font-size:14px;color:var(--mute);margin-bottom:10px}.crumb a{color:inherit}.wbtn{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}.btn{display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border-radius:99px;border:1px solid var(--teal);color:var(--deep);text-decoration:none;font-weight:500}</style>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);margin-top:24px}
+.facts{list-style:none;padding:0;margin:0;border-top:1px solid var(--line)}
+.facts li{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.facts b{font-family:"Noto Serif TC",serif;color:var(--teal);font-size:18px}
+.sub{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.sub span{background:var(--sand);border:1px solid var(--line);border-radius:8px;padding:6px 12px;font-size:14px}
+.org{margin-top:28px;display:grid;gap:14px;justify-items:center;padding:24px 12px;border:1px solid var(--line);border-radius:14px;background:var(--sand)}
+.org .lv{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;position:relative}
+.org .lv+.lv::before{content:"";position:absolute;top:-14px;left:50%;height:14px;border-left:1.5px solid var(--line)}
+.nd{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px 16px;font-weight:500;text-align:center}
+.nd small{display:block;font-size:13px;color:var(--mute);font-weight:400}
+.nd.key{border:2px solid var(--teal);color:var(--deep);font-weight:700}
+.grps .nd{border-top:3px solid var(--teal);font-size:15px}.grps .nd.edu{border-top-color:var(--mud)}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+</style>
+<section class="band" id="about"><div class="wrap">
+  <p class="crumb"><a href="index.html">首頁</a> ／ 關於聯盟</p>
+  <h2>關於聯盟<span class="tag now">已確認</span></h2>
+  <div class="two">
+    <div>
+      <p>臺北市華江溼地守護聯盟是依人民團體法設立的非營利教育公益團體，整合關心華江溼地的社區居民、學者、專家與熱心人士，研究溼地生態，執行保育、復育與教育工作，以保護華江溼地環境為宗旨。</p><p style="font-size:14px;color:var(--mute)">（摘自聯盟組織章程第二條）</p>
+      <p class="todo">簡介 150–300 字（成立緣起、宗旨）待聯盟提供；理監事與會員單位經同意後具名</p>
+    </div>
+    <ul class="facts">
+      <li><b>2007</b><span>聯盟成立，開始生態監測</span></li>
+      <li><b>2014</b><span>正式立案成立「社團法人臺北市華江溼地守護聯盟」</span></li>
+      <li><b>2015</b><span>舉辦華江雁鴨季樂活溼地研討會；協辦臺北市教師淡水河系探究教學研習</span></li>
+      <li><b>2017</b><span>主辦華江雁鴨自然公園溼地導覽 12 場；與動保處合辦「濕坔雁行」雁鴨季</span></li>
+      <li><b>2018</b><span>合辦民間版溼地日系列講座與工作坊，促成「淡水河流域復育聯盟」</span></li>
+      <li><b>2020</b><span>舉辦華江雁鴨季「敬濕地法自然：後疫情時代的濕地樂活」交流會</span></li>
+      <li><b>2025</b><span>主辦華江濕地論壇</span></li>
+      <li><b>2026</b><span>續辦華江濕地論壇，景澤創意、台北記憶倉庫協辦</span></li>
+    </ul>
+  </div>
+  <div class="org" aria-label="組織架構">
+    <div class="lv"><span class="nd">會員大會</span></div>
+    <div class="lv"><span class="nd">理事會</span><span class="nd">監事會</span></div>
+    <div class="lv"><span class="nd key">秘書處<small>秘書長</small></span></div>
+    <div class="lv grps"><span class="nd">鳥相組</span><span class="nd">底棲組</span><span class="nd">植物組</span><span class="nd">蝶相組</span><span class="nd">兩棲組</span><span class="nd">月池組</span><span class="nd edu">環境教育組</span></div>
+  </div>
+  <p class="todo">秘書處編制待會員大會或理事會通過；各組組長之後公布</p>
+  <div class="sub" aria-label="第二層頁面"><span>緣起與宗旨</span><span>大事記</span><span>組織與分組</span><span>會員單位與夥伴</span><span>章程</span></div>
+</div></section>
+
+<style>
+footer{background:#08332d;color:#d5ebe5;padding:40px max(5vw,16px)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}
+footer img{width:72px;height:72px;border-radius:6px}
+footer a{color:#fff}
+.links{display:flex;gap:16px;flex-wrap:wrap;font-size:14px}
+.credit{margin-top:24px!important;padding-top:16px;border-top:1px solid #ffffff26;font-size:13px;color:#a9cfc6;display:block!important}
+</style>
+<footer id="contact"><div class="wrap">
+  <div style="display:flex;gap:16px;align-items:center"><img src="img/logo.jpg" alt=""><div><strong style="color:#fff">臺北市華江溼地守護聯盟</strong><br><span style="font-size:14px">信箱：待提供　｜　<a href="https://www.facebook.com/HWGATW" rel="noopener">Facebook 粉絲專頁</a></span></div></div>
+</div>
+  <div class="wrap credit">© 臺北市華江溼地守護聯盟　｜　網站維護：大浪據文化有限公司</div>
+</footer>
+
+<script>{
+for(const f of document.querySelectorAll('.mini')){
+  let c;try{c=JSON.parse(f.dataset.c)}catch(e){continue}
+  const m=Math.max(...c.v),el=f.querySelector('.bars');
+  const fmt=v=>v>=1000?(v/1000).toFixed(1)+'k':(Number.isInteger(v)?v:v.toFixed(1));
+  el.innerHTML=c.v.map((v,i)=>`<div class="${v===m?'mx':''}" style="height:${Math.max(3,v/m*100)}%" title="${c.l[i]}：${v}${c.u}"><i>${fmt(v)}</i><span>${c.l[i]}</span></div>`).join('');
+}}</script>
+</body>
+</html>

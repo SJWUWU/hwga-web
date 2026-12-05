@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>生態監測成果｜華江溼地守護聯盟</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 安靜、在地、長期守護的公民團體
+   IDEA: 一張溼地導覽解說牌——潮線、沙洲、雁鴨
+   PICTURE: 封面為華江溼地空拍照（吳思儒提供）
+   COLOUR and TYPE: 標誌青綠 #0C9480 主色、沙洲米 #f3efe4、泥灘褐點綴；Noto Serif TC 標題
+   LAYOUT: 單頁捲動，六段對應六個主選單，每段標示上線批次 */
+:root{color-scheme:light dark;--teal:#0C9480;--deep:light-dark(#08584d,#7fd4c4);--bg:light-dark(#fbfaf6,#0c1a18);--sand:light-dark(#f3efe4,#14262a);--ink:light-dark(#14211f,#e6efec);--mute:light-dark(#55635f,#9fb3ae);--line:light-dark(#d9d3c3,#24403b);--mud:#9a6b3f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.7 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Noto Serif TC",serif;line-height:1.15;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,4vw,40px);color:var(--deep)}
+a{color:var(--deep)}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}.wrap{max-width:1180px;margin:0 auto}
+.tag{display:inline-block;font-size:13px;padding:2px 10px;border-radius:99px;border:1px solid var(--line);color:var(--mute);margin-left:10px;vertical-align:middle;font-family:"Noto Sans TC",sans-serif}
+.tag.now{background:var(--teal);color:#fff;border-color:var(--teal)}
+.todo{color:var(--mute);font-size:14px;border-left:3px solid var(--line);padding-left:12px;margin-top:14px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{max-width:1180px;margin:0 auto;display:flex;align-items:center;gap:16px;padding:10px max(5vw,16px);flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:700}
+.brand img{width:40px;height:40px;border-radius:4px}
+.brand small{display:block;font-weight:400;font-size:12px;color:var(--mute);line-height:1.2}
+nav{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
+nav a{text-decoration:none;color:var(--ink);padding:10px 12px;border-radius:8px;font-size:15px;min-height:44px;display:flex;align-items:center}
+nav a:hover,nav a:focus-visible{background:var(--sand)}
+nav a.cta{background:var(--teal);color:#fff}
+@media(max-width:900px){nav{width:100%;margin:0;overflow-x:auto;flex-wrap:nowrap}nav a{flex:none}}
+</style>
+<header><div class="bar">
+  <a class="brand" href="index.html#top"><img src="img/logo.jpg" alt="HWGA 標誌"><span>華江溼地守護聯盟<small>Huachiang Wetland Guardian Alliance</small></span></a>
+  <nav aria-label="主選單">
+    <a href="about.html">關於聯盟</a><a href="index.html#wetland">華江溼地</a><a href="monitoring.html">生態監測成果</a><a href="forum.html">華江濕地論壇</a><a href="index.html#news">最新消息</a><a href="index.html#join">一起參與</a><a class="cta" href="#contact">聯絡我們</a>
+  </nav>
+</div></header>
+
+<style>
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:24px}
+.card{border:1px solid var(--line);border-radius:12px;padding:20px;background:var(--bg)}
+.card h3{font-size:20px;margin-bottom:6px}
+.card p{margin:0;color:var(--mute);font-size:15px}
+.groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:22px}
+.grp{border:1px solid var(--line);border-top:4px solid var(--teal);border-radius:10px;padding:16px;background:var(--bg)}
+.grp h3{font-size:19px;margin-bottom:4px}.grp p{margin:0;color:var(--mute);font-size:14.5px}
+.grp.edu{border-top-color:var(--mud)}
+</style>
+<style>
+.gcards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:18px;margin-top:24px}
+.gc{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--bg);display:flex;flex-direction:column}
+.gc img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}
+.ph{position:relative}.pyr{position:absolute;left:10px;bottom:10px;background:#0b2c27cc;color:#fff;font-size:12.5px;padding:2px 9px;border-radius:99px}
+.gc .bd{padding:16px 18px 18px;display:flex;flex-direction:column;gap:10px;flex:1}
+.gc h3{font-size:21px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.gc h3 small{font:400 13px "Noto Sans TC",sans-serif;color:var(--mute)}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:10px 0}
+.nums div{display:flex;flex-direction:column}
+.nums b{font:700 clamp(18px,2.2vw,22px)/1.2 "Noto Serif TC",serif;color:var(--deep);white-space:nowrap}
+.nums span{font-size:12.5px;color:var(--mute);line-height:1.35}
+.gc p{margin:0;font-size:15px}
+.gc .warn{font-size:14px;color:var(--mute)}
+.gc.edu{border-top:4px solid var(--mud)}.gc.edu .bars div{background:var(--mud)}.gc:not(.edu){border-top:4px solid var(--teal)}
+.bars{display:flex;align-items:flex-end;gap:6px;height:74px;margin-top:2px}
+.bars div{flex:1;background:var(--teal);opacity:.85;border-radius:3px 3px 0 0;position:relative;min-height:2px}
+.bars div span{position:absolute;top:calc(100% + 4px);left:50%;transform:translateX(-50%);font-size:10.5px;color:var(--mute);white-space:nowrap;max-width:5em;overflow:hidden;text-overflow:clip}
+.bars div.mx{background:var(--deep);opacity:1}
+.bars div i{position:absolute;top:-17px;left:50%;transform:translateX(-50%);font-size:11px;font-style:normal;color:var(--ink);white-space:nowrap}
+.mini{margin:2px 0 4px}.loc{margin:0}.loc img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;display:block}.loc figcaption{font-size:12.5px;color:var(--mute);margin-top:4px}.mini figcaption{font-size:12.5px;color:var(--mute);margin-bottom:20px}.mini .bars{height:84px;margin-bottom:22px}
+.src{font-size:13px;color:var(--mute);margin-top:14px}
+.lit{margin-top:40px;border-top:1px solid var(--line);padding-top:28px}
+.lit h3{font-size:24px;color:var(--deep);margin-bottom:6px}
+.lit ol{padding-left:1.4em;margin:12px 0 0;display:grid;gap:10px;max-width:60em}
+.lit li{font-size:15px}
+.lh{font:600 16px "Noto Sans TC",sans-serif;color:var(--ink);margin:22px 0 0}
+.lit a{white-space:nowrap}
+.lit .k{display:inline-block;font-size:12px;border:1px solid var(--line);border-radius:99px;padding:0 8px;margin-right:6px;color:var(--mute)}
+</style>
+<style>
+.more{display:inline-flex;align-items:center;gap:6px;margin-top:auto;padding-top:6px;font-weight:500;text-decoration:none}
+.more:hover{text-decoration:underline}
+.wbtn{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border-radius:99px;border:1px solid var(--teal);color:var(--deep);text-decoration:none;font-weight:500}
+.btn.fill{background:var(--teal);color:#fff}
+.crumb{font-size:14px;color:var(--mute);margin-bottom:10px}.crumb a{color:var(--mute)}
+.jump{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.jump a{font-size:14px;padding:6px 14px;border-radius:99px;background:var(--sand);text-decoration:none;color:var(--ink)}
+.gd{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(20px,3vw,40px);padding:36px 0;border-top:1px solid var(--line);scroll-margin-top:80px}
+.gd .ph img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;display:block}
+.gd .bd{display:flex;flex-direction:column;gap:12px}
+.gd h3{font-size:28px;color:var(--deep);display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.gd h3 small{font:400 14px "Noto Sans TC",sans-serif;color:var(--mute)}
+.gd h4{font:600 15px "Noto Sans TC",sans-serif;margin:6px 0 0;color:var(--ink)}
+.gd p{margin:0;font-size:15.5px}.gd .warn{color:var(--mute);font-size:15px}
+.gd ul{margin:0;padding-left:1.2em;font-size:14.5px;display:grid;gap:4px}
+.gd .bars{height:96px}
+@media(max-width:820px){.gd{grid-template-columns:1fr}}
+</style>
+<section class="band" id="work"><div class="wrap">
+  <p class="crumb"><a href="index.html">首頁</a> ／ 生態監測成果</p>
+  <h2>生態監測成果</h2>
+  <p style="max-width:46em">聯盟依物種與棲地分組，每月或每季在華江溼地固定調查。114 年度六個監測組共出動 53 次、志工 181 人次，成果作為棲地經營管理與氣候變遷環境變動的依據；環境教育組把監測帶進學校與社區。</p>
+  <nav class="jump" aria-label="分組"><a href="#g-bird">鳥相組</a><a href="#g-crab">底棲組</a><a href="#g-plant">植物組</a><a href="#g-butterfly">蝶相組</a><a href="#g-frog">兩棲組</a><a href="#g-moon">月池組</a><a href="#g-edu">環境教育組</a></nav>
+  <article class="gd" id="g-bird">
+    <div class="ph"><span class="pyr">小水鴨（公、母）</span><img src="img/bird.jpg" alt="泥灘上覓食的一對小水鴨"></div>
+    <div class="bd">
+      <h3>鳥相組<small>每月一次・穿越線法</small></h3>
+      <h4>調查方法</h4><p>每月一次，沿固定穿越線步行，記錄看到與聽到的鳥種和數量。</p>
+      <h4>114 年（2025）成果</h4>
+      
+      <div class="nums"><div><b>71 種</b><span>28 科（114 年截至 11 月）</span></div><div><b>104 隻</b><span>小水鴨 1 月高峰</span></div><div><b>93 人次</b><span>年度志工投入</span></div></div>
+      <figure class="mini" data-c='{"t": "114 年每月記錄鳥種數", "u": "種", "l": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11"], "v": [38, 36, 33, 33, 30, 22, 31, 35, 41, 38, 42]}'><figcaption>114 年每月記錄鳥種數</figcaption><div class="bars"></div></figure>
+      <p>小水鴨是華江最具代表性的冬候鳥，114 年 1、2 月各約百隻，3 月起北返、10 月底再回來。長期看，1–4 月同期紀錄從 2009–2011 年每年 6,000 隻以上降到 2016 年 781 隻。</p>
+      <p class="warn">近三年穩定出現的雁鴨科只剩小水鴨與花嘴鴨；夏季長草覆蓋灘地，建議增加賞鳥平台前除草。</p>
+      <h4>相關研究</h4><ul><li>Hsu 等（2014）華江溼地度冬小水鴨棲地特徵，<i>Wetlands</i></li><li>黃國文（2012）華江濕地小水鴨度冬棲地之適應性管理（博士論文）</li><li>曾威捷（2015）以小水鴨分布探討棲地改善工程的影響（碩士論文）</li><li>吳台琪（2011）社區參與華江雁鴨自然公園長期生態監測之研究（碩士論文）</li><li>Liao 等（2019）棲地條件與小水鴨族群下降，EGU</li></ul>
+      <p class="todo">組長與組員介紹、樣區地圖、歷年趨勢圖待補</p>
+    </div>
+  </article>
+  <article class="gd" id="g-crab">
+    <div class="ph"><span class="pyr">台灣泥蟹｜吳思儒 攝</span><img src="img/crab.jpg" alt="泥灘上舉螯的台灣泥蟹群"></div>
+    <div class="bd">
+      <h3>底棲組<small>春、夏、秋各一次</small></h3>
+      <h4>調查方法</h4><p>春、夏、秋各調查一次，記錄泥灘蟹類密度（隻/m²）與幼蟹背甲寬。</p>
+      <h4>114 年（2025）成果</h4>
+      
+      <div class="nums"><div><b>147.6</b><span>4 月平均密度（隻/m²）</span></div><div><b>323.6</b><span>8 月全年高峰</span></div><div><b>40.9</b><span>11 月度冬下降</span></div></div>
+      <figure class="mini" data-c='{"t": "114 年泥灘蟹類平均密度（隻/m²）", "u": "", "l": ["4 月", "8 月", "11 月"], "v": [147.6, 323.6, 40.9]}'><figcaption>114 年泥灘蟹類平均密度（隻/m²）</figcaption><div class="bars"></div></figure>
+      <p>8 月幼蟹密度約 50 隻/m²、平均背甲寬降到 4.31 mm，夏季是泥灘蟹類繁殖與幼體加入的關鍵期。</p>
+      <p class="warn">建議 8 月嚴格限制泥灘地的踩踏與工程擾動。</p>
+      <h4>相關研究</h4><ul><li>吳思儒等（2024）臺北市華江濕地地形變化對於底棲生物之影響</li><li>大浪據文化（2024）113 年華江濕地清淤工程生態監測結案報告書</li></ul>
+      <p class="todo">組長與組員介紹、樣區地圖、歷年趨勢圖待補</p>
+    </div>
+  </article>
+  <article class="gd" id="g-plant">
+    <div class="ph"><span class="pyr">2025</span><img src="img/plant.jpg" alt="114 年植物調查記錄的開花植物"></div>
+    <div class="bd">
+      <h3>植物組<small>每月一次・分區與穿越線</small></h3>
+      <h4>調查方法</h4><p>每月一次分區調查，並於雙月沿穿越線記錄植物種類與優勢種。</p>
+      <h4>114 年（2025）成果</h4>
+      
+      <div class="nums"><div><b>71 種</b><span>4 月全年高峰</span></div><div><b>52 種</b><span>5 月南區人工草地</span></div><div><b>39 人次</b><span>年度志工投入</span></div></div>
+      <figure class="mini" data-c='{"t": "114 年雙月穿越線記錄植物種數", "u": "種", "l": ["2 月", "4 月", "6 月", "8 月", "10 月", "12 月"], "v": [60, 71, 38, 42, 42, 43]}'><figcaption>114 年雙月穿越線記錄植物種數</figcaption><div class="bars"></div></figure>
+      <p>菊科在各樣區都是優勢科，其次為禾本科、豆科、莎草科。定期割草的人工草地物種最多，長草區多被蘆葦、小花蔓澤蘭佔據。</p>
+      <p class="warn">外來入侵種小花蔓澤蘭正在結果飄散；12 月記錄到野菰。</p>
+      <h4>相關研究</h4><ul><li>Lin 等（2016）水文驅動華江感潮淡水濕地植被演替，<i>Wetlands</i></li><li>黃俊翰等（2011）華江濕地植被分佈成因之探討</li><li>范義彬（2025）依據生態監測為基礎的除草管理—以華江雁鴨自然公園為例</li></ul>
+      <p class="todo">組長與組員介紹、樣區地圖、歷年趨勢圖待補</p>
+    </div>
+  </article>
+  <article class="gd" id="g-butterfly">
+    <div class="ph"><span class="pyr">孔雀蛺蝶｜范義彬 攝</span><img src="img/butterfly.jpg" alt="停在大花咸豐草上展翅的孔雀蛺蝶"></div>
+    <div class="bd">
+      <h3>蝶相組<small>每月一次・穿越線法</small></h3>
+      <h4>調查方法</h4><p>每月一次，沿穿越線記錄蝶種、隻次與訪花的蜜源植物。</p>
+      <h4>114 年（2025）成果</h4>
+      
+      <div class="nums"><div><b>44 種</b><span>5 科（2023–2025）</span></div><div><b>1,537</b><span>累計隻次</span></div><div><b>20 種</b><span>蜜源植物</span></div></div>
+      <figure class="mini" data-c='{"t": "114 年每月蝶類隻次（1–10 月）", "u": "", "l": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10"], "v": [147, 140, 610, 772, 174, 147, 93, 176, 109, 109]}'><figcaption>114 年每月蝶類隻次（1–10 月）</figcaption><div class="bars"></div></figure>
+      <p>沖繩小灰蝶、小小灰蝶合計 552 隻次最多；大花咸豐草吸引 21 種蝶類訪花。缺少代表森林的蛇目蝶類，華江屬典型的草原型蝶相。</p>
+      <p class="warn">建議 4 月至 5 月中旬避免大規模除草。</p>
+      <h4>相關研究</h4><ul><li>范義彬（2025）依據生態監測為基礎的除草管理—以華江雁鴨自然公園為例</li></ul>
+      <p class="todo">組長與組員介紹、樣區地圖、歷年趨勢圖待補</p>
+    </div>
+  </article>
+  <article class="gd" id="g-frog">
+    <div class="ph"><span class="pyr">黑眶蟾蜍｜吳思儒 攝</span><img src="img/frog.jpg" alt="夜間燈光下水泥牆邊的黑眶蟾蜍"></div>
+    <div class="bd">
+      <h3>兩棲組<small>每季一次夜調・7 條樣線</small></h3>
+      <h4>調查方法</h4><p>每季一次夜間調查，沿 7 條樣線記錄蛙種與隻次。</p>
+      <h4>114 年（2025）成果</h4>
+      
+      <div class="nums"><div><b>4 種</b><span>4 科蛙類</span></div><div><b>898</b><span>年度隻次</span></div><div><b>483</b><span>小雨蛙，佔 53.8%</span></div></div>
+      <figure class="mini" data-c='{"t": "114 年各蛙種隻次（四季合計）", "u": "", "l": ["小雨蛙", "澤蛙", "黑眶蟾蜍", "斑腿樹蛙"], "v": [483, 350, 58, 7]}'><figcaption>114 年各蛙種隻次（四季合計）</figcaption><div class="bars"></div></figure>
+      <p>華江橋下水池（樣線 5）蛙種與數量最多。黑眶蟾蜍 58 隻次，為近五年新高。</p>
+      <p class="warn">外來入侵種斑腿樹蛙自 2021 年發現後持續出現，菜園擴大與儲水容器可能助長擴散。</p>
+      <p class="todo">組長與組員介紹、樣區地圖、歷年趨勢圖待補</p>
+    </div>
+  </article>
+  <article class="gd" id="g-moon">
+    <div class="ph"><span class="pyr">月池｜衛星影像：Google</span><img src="img/moon.jpg" alt="月池衛星影像：新月形水池、生態島與橫越的木棧道"></div>
+    <div class="bd">
+      <h3>月池組<small>每月一次・物候監測</small></h3>
+      <h4>調查方法</h4><p>每月一次，記錄月池周邊植物種類與物候，並巡查入侵種、水質與設施狀況。</p>
+      <h4>114 年（2025）成果</h4>
+      
+      <div class="nums"><div><b>66 種</b><span>1 月月池周邊（22 科）</span></div><div><b>12 次</b><span>年度調查</span></div><div><b>4 處</b><span>紅火蟻巢（已通報）</span></div></div>
+      <figure class="mini" data-c='{"t": "114 年每月月池周邊植物種數", "u": "種", "l": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12"], "v": [66, 69, 59, 61, 48, 55, 40, 23, 21, 25, 23, 40]}'><figcaption>114 年每月月池周邊植物種數</figcaption><div class="bars"></div></figure>
+      <p>月池西側靠自行車道的區塊物種最豐富。銅錢草自 4 月起在東岸爆發，至 7 月成為絕對優勢種，綬草、線柱蘭幾乎消失。</p>
+      <p class="warn">布袋蓮隨潮汐入侵、9–10 月水體混濁有油汙、生態島土堤崩塌，需優先處理。</p>
+      <p class="todo">組長與組員介紹、樣區地圖、歷年趨勢圖待補</p>
+    </div>
+  </article>
+  <article class="gd edu" id="g-edu">
+    <div class="ph"><span class="pyr">草地掃網觀察昆蟲</span><img src="img/edu.jpg" alt="在華江雁鴨自然公園草地上用捕蟲網掃網觀察昆蟲，背景為斜張橋"></div>
+    <div class="bd">
+      <h3>環境教育組<small>論壇・培訓・營隊</small></h3>
+      <h4>調查方法</h4><p>辦理華江濕地論壇、志工培訓、讀書會、工作坊、夏令營與年度成果發表。</p>
+      <h4>114 年（2025）成果</h4>
+      
+      <div class="nums"><div><b>8 場</b><span>114 年度活動</span></div><div><b>約 254</b><span>參與人次</span></div><div><b>2 梯</b><span>夏令營（40、36 人）</span></div></div>
+      <figure class="mini" data-c='{"t": "114 年各活動參與人數", "u": "", "l": ["論壇", "移訓", "讀書", "讀書", "工坊", "工坊", "營隊", "營隊", "發表"], "v": [54, 27, 12, 10, 21, 22, 40, 36, 22]}'><figcaption>114 年各活動參與人數</figcaption><div class="bars"></div></figure>
+      <p>辦理華江濕地論壇、志工移地訓練、讀書會、夏令營培力工作坊與年度成果發表會，把監測數據轉成學童看得懂的濕地課程。</p>
+      <h4>相關研究</h4><ul><li>吳思儒等（2010）社區推廣濕地環境教育—以臺北市華江雁鴨季嘉年華為例</li><li>吳思儒等（2010）學校本位的濕地教育營造—以臺北市立大理高中為例</li><li>范義彬等（2011）華江雁鴨自然公園社區營造暨濕地教育</li><li>范義彬等（2012）溼地探索教育之實施—以華江雁鴨自然公園為例</li></ul>
+      <p class="todo">組長與組員介紹、樣區地圖、歷年趨勢圖待補</p>
+    </div>
+  </article>
+  <p class="src">資料來源：臺北市華江溼地守護聯盟，114 年度國家重要濕地生態環境調查及復育計畫期末報告（2025-12）；各組圖表為 114 年（2025）數據：鳥相取自華江鳥類資料統計 2025、蝶相取自蝶調統計表、其餘取自期末報告；斑腿樹蛙隻次由總數推算。照片：聯盟物種照片庫、監測紀錄與 114 年度期末報告，左下標物種、攝影者與拍攝年份。</p>
+  <p class="todo">物種照拍攝地點待確認是否在華江</p>
+
+  <div class="lit" id="literature">
+    <h3>監測報告與相關文獻</h3>
+    <p style="margin:0;color:var(--mute);font-size:15px">以華江溼地為研究地點的學術論文與報告，依類別、年份新到舊排列。</p>
+    <h4 class="lh">期刊論文</h4>
+    <ol>
+      <li>Lin, H.-J., Huang, C.-H., Hwang, G.-W., Hsu, C.-B., Chen, C.-P., &amp; Hsieh, H.-L. (2016). Hydrology drives vegetation succession in a tidal freshwater wetland of subtropical Taiwan. <i>Wetlands</i>, 36(6), 1109–1117. <a href="https://link.springer.com/article/10.1007/s13157-016-0828-6">DOI</a></li>
+      <li>施上粟、黃國文、俞維昇、陳有祺、方偉達（2015）。華江溼地小水鴨棲地復育方案選擇評估。《農業工程學報》，61(1)，65–80。<a href="https://doi.org/10.29974/JTAE.201503_61(1).0005">DOI</a></li>
+      <li>An ecosystem-service approach to evaluate the role of non-native species in urbanized wetlands (2015). <i>International Journal of Environmental Research and Public Health</i>, 12(4)（華江溼地為研究樣區之一）。<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4410225/">全文</a></li>
+      <li>Hsu, C.-B., Hwang, G.-W., Lu, J.-F., Chen, C.-P., Tao, H.-H., &amp; Hsieh, H.-L. (2014). Habitat characteristics of the wintering common teal in the Huajiang wetland, Taiwan. <i>Wetlands</i>, 34(6), 1207–1218. <a href="https://link.springer.com/article/10.1007/s13157-014-0581-7">DOI</a></li>
+      <li>方偉達、薛怡珍、何一先（2008）。河川匯流處低水護岸之生態影響現象—以華江雁鴨自然公園為例。《環境與生態學報》，1(2)。</li>
+    </ol>
+    <h4 class="lh">學位論文</h4>
+    <ol>
+      <li>曾威捷（2015）。以小水鴨（<i>Anas crecca</i>）分布探討華江濕地棲地改善工程的影響（碩士論文）。國立臺灣大學生態學與演化生物學研究所。<a href="https://tdr.lib.ntu.edu.tw/handle/123456789/52428">臺大典藏</a></li>
+      <li>黃國文（2012）。華江濕地小水鴨度冬棲地之適應性管理（博士論文）。國立臺灣大學土木工程學系。<a href="https://scholars.lib.ntu.edu.tw/handle/123456789/172271">臺大學術庫</a></li>
+      <li>吳台琪（2011）。社區參與華江雁鴨自然公園長期生態監測之研究（碩士論文）。國立臺灣大學農業經濟學研究所。<a href="http://ntur.lib.ntu.edu.tw/handle/246246/253014">臺大典藏</a></li>
+      <li>吳思儒（2008）。濕地的社區參與式管理—以臺北市華江雁鴨自然公園為例（碩士論文）。國立臺北大學自然資源與環境管理研究所。<a href="https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dnclcdr&amp;s=id%3D%22095NTPU0399004%22.&amp;searchmode=basic">博碩士論文系統</a></li>
+      <li>陳玟瑾（2000）。臺北市華江雁鴨自然公園使用者態度之研究（碩士論文）。國立臺灣大學森林學研究所。</li>
+    </ol>
+    <h4 class="lh">研討會論文</h4>
+    <ol>
+      <li>范義彬（2025）。依據生態監測為基礎的除草管理—以華江雁鴨自然公園為例。第十六屆台灣濕地生態系研討會。</li>
+      <li>吳思儒、陳建志、林柏安、阮韞澈、郭子嘉（2024）。臺北市華江濕地地形變化對於底棲生物之影響。第十五屆台灣濕地生態系研討會，國立臺灣師範大學。</li>
+      <li>Liao, C.-Y., Hsu, A.-T., Wang, J.-F., et al. (2019). Linkage of habitat conditions and declination of green-winged teal (<i>Anas crecca</i>) population in the Huajiang wetland of Taiwan. EGU General Assembly 2019. <a href="https://ui.adsabs.harvard.edu/abs/2019EGUGA..21.6303L/abstract">摘要</a></li>
+      <li>徐崇斌、陶曉航、黃國文、陳章波、謝蕙蓮（2012）。華江溼地小水鴨越冬棲地之特徵。第四屆海峽兩岸人工濕地暨第三屆台灣濕地生態系聯合研討會。<a href="https://ir.sinica.edu.tw/handle/201000000A/10254">中研院典藏</a></li>
+      <li>范義彬、黃馨葱、吳思儒、謝蕙蓮、陳章波（2012）。溼地探索教育之實施—以華江雁鴨自然公園為例。第四屆海峽兩岸人工濕地暨第三屆台灣濕地生態系聯合研討會。<a href="https://ir.sinica.edu.tw/handle/201000000A/10253">中研院典藏</a></li>
+      <li>范義彬、黃馨葱、吳思儒、謝蕙蓮、陳章波（2011）。華江雁鴨自然公園社區營造暨濕地教育。第二屆台灣濕地生態系研討會。<a href="https://ir.sinica.edu.tw/handle/201000000A/10117">中研院典藏</a></li>
+      <li>黃國文、范嵐楓、謝蕙蓮、陳章波、施上粟、李聖文、李鴻源（2011）。華江濕地環境因子與小水鴨數量變化之研究。第二屆台灣濕地生態系研討會。<a href="https://ir.sinica.edu.tw/handle/201000000A/10124">中研院典藏</a></li>
+      <li>黃國文、黃守忠、謝蕙蓮、陳章波、楊勝崎、陳曉怡、李鴻源（2011）。雁鴨度冬期華江濕地風速空間分布特性之研究。第二屆台灣濕地生態系研討會。<a href="https://ir.sinica.edu.tw/handle/201000000A/10123">中研院典藏</a></li>
+      <li>黃俊翰、徐崇斌、陳章波、謝蕙蓮（2011）。華江濕地植被分佈成因之探討。第二屆台灣濕地生態系研討會。<a href="https://ir.sinica.edu.tw/handle/201000000A/10122">中研院典藏</a></li>
+      <li>黃守忠、陳岳輝、黃國文、盧堅富、謝蕙蓮（2011）。小水鴨在華江濕地度冬期間的時間與空間分佈變化。第二屆台灣濕地生態系研討會。<a href="https://ir.sinica.edu.tw/handle/201000000A/10234">中研院典藏</a></li>
+      <li>吳思儒、范義彬、陳章波、黃馨葱、謝蕙蓮（2010）。社區推廣濕地環境教育—以臺北市華江雁鴨季嘉年華為例。2010 環境教育學術暨實務交流研討會。<a href="https://ir.sinica.edu.tw/handle/201000000A/10112">中研院典藏</a></li>
+      <li>吳思儒、范義彬、陳章波、謝蕙蓮、黃馨葱（2010）。學校本位的濕地教育營造—以臺北市立大理高中為例。2010 環境教育學術暨實務交流研討會。<a href="https://ir.sinica.edu.tw/handle/201000000A/10113">中研院典藏</a></li>
+      <li>吳思儒、范義彬、陳章波、謝蕙蓮、黃馨葱（2010）。社區推廣濕地保育—以臺北市華江雁鴨季嘉年華為例。第一屆台灣溼地生態系研討會。<a href="https://ir.sinica.edu.tw/handle/201000000A/10100">中研院典藏</a></li>
+      <li>朱蕙芳、范義彬、黃馨葱、謝蕙蓮、陳章波（2010）。溼地教育之實施—以華江雁鴨自然公園為例。第一屆台灣溼地生態系研討會。<a href="https://ir.sinica.edu.tw/handle/201000000A/10109">中研院典藏</a></li>
+      <li>王芳琳、黃守忠、廖思涵、李雅雯、謝蕙蓮、陳章波（2010）。華江濕地小水鴨攝食地食物質量之初探。第一屆台灣溼地生態系研討會。<a href="https://ir.sinica.edu.tw/handle/201000000A/10101">中研院典藏</a></li>
+      <li>方偉達、何一先、方偉宏（2007）。華江橋雁鴨保護區棲地變遷研究。2007 溼地環境與生態旅遊研討會，臺南。</li>
+    </ol>
+    <h4 class="lh">監測與計畫報告</h4>
+    <ol>
+      <li>臺北市華江溼地守護聯盟（2025）。《114 年度國家重要濕地生態環境調查及復育計畫：華江雁鴨自然公園溼地保育經營管理計畫 期末報告》。農業部林業及自然保育署補助、臺北市政府動物保護處主辦。</li>
+      <li>大浪據文化有限公司（2024）。《113 年臺北市華江濕地清淤工程生態監測結案報告書》（計畫主持人：吳思儒）。臺北市政府動物保護處委託；臺北市華江溼地守護聯盟協力。</li>
+      <li>吳思儒（2023）。《110 至 111 年度淡水河流域重要濕地（含保育利用計畫範圍）委託管理成果報告》（含大漢新店重要濕地）。內政部營建署城鄉發展分署；景澤創意有限公司。</li>
+      <li>臺北市政府（2017）。《臺北市野雁保護區保育計畫》（106 年 2 月修，農委會核定版）。<a href="https://biodiv.gov.taipei/upload/down/report107%E5%B9%B4%E5%BA%A6%E8%87%BA%E5%8C%97%E5%B8%82%E8%87%AA%E7%84%B6%E4%BF%9D%E8%AD%B7%E5%8D%80%E5%9F%9F%E5%8F%8A%E5%85%B6%E5%91%A8%E9%82%8A%E7%92%B0%E5%A2%83%E7%9B%A3%E6%B8%AC%E8%A8%88%E7%95%AB107022715_2.pdf">PDF</a></li>
+      <li>臺北市政府（2010）。《99 年度國家重要溼地生態環境調查及復育計畫：華江雁鴨自然公園溼地保育經營管理計畫》（含子計畫二：社區長期生態監測）。<a href="https://wetland-tw.nps.gov.tw/upload/file/20190611150855583.pdf">PDF</a></li>
+    </ol>
+    <p class="todo">歷年聯盟期末報告（98–113 年度）可再補；論壇簡報待補</p>
+  </div>
+</div></section>
+
+<style>
+footer{background:#08332d;color:#d5ebe5;padding:40px max(5vw,16px)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}
+footer img{width:72px;height:72px;border-radius:6px}
+footer a{color:#fff}
+.links{display:flex;gap:16px;flex-wrap:wrap;font-size:14px}
+.credit{margin-top:24px!important;padding-top:16px;border-top:1px solid #ffffff26;font-size:13px;color:#a9cfc6;display:block!important}
+</style>
+<footer id="contact"><div class="wrap">
+  <div style="display:flex;gap:16px;align-items:center"><img src="img/logo.jpg" alt=""><div><strong style="color:#fff">臺北市華江溼地守護聯盟</strong><br><span style="font-size:14px">信箱：待提供　｜　<a href="https://www.facebook.com/HWGATW" rel="noopener">Facebook 粉絲專頁</a></span></div></div>
+</div>
+  <div class="wrap credit">© 臺北市華江溼地守護聯盟　｜　網站維護：大浪據文化有限公司</div>
+</footer>
+
+<script>{
+for(const f of document.querySelectorAll('.mini')){
+  let c;try{c=JSON.parse(f.dataset.c)}catch(e){continue}
+  const m=Math.max(...c.v),el=f.querySelector('.bars');
+  const fmt=v=>v>=1000?(v/1000).toFixed(1)+'k':(Number.isInteger(v)?v:v.toFixed(1));
+  el.innerHTML=c.v.map((v,i)=>`<div class="${v===m?'mx':''}" style="height:${Math.max(3,v/m*100)}%" title="${c.l[i]}：${v}${c.u}"><i>${fmt(v)}</i><span>${c.l[i]}</span></div>`).join('');
+}}</script>
+</body>
+</html>
